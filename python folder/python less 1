@@ -1,0 +1,23 @@
+# this is a comment - used by human and not only machines
+this is another line with a comment
+
+these are variables
+
+my_name "mavuko","john","augustin"
+my_age = 27
+
+print("hello world, this amazing")
+print(my _name)
+print(my _age)
+print (my _name,my_age)
+
+
+# calculate the sum of two numbers
+
+value1 = 45
+value2 = 34
+
+print(value1 * value2 )
+
+value3 = 5
+value4 = 2
